@@ -1,0 +1,75 @@
+[
+    {
+      "correo": "juan@gmail.com",
+      "contraseña": "password123",
+      "foto": "assets/images/user1.jpg",
+      "primer_nombre": "Juan",
+      "segundo_nombre": "Carlos",
+      "apellido_paterno": "Pérez",
+      "apellido_materno": "Gomez"
+    },
+    {
+      "correo": "maria@gmail.com",
+      "contraseña": "password456",
+      "foto": "assets/images/user2maria.jpg",
+      "primer_nombre": "María",
+      "segundo_nombre": "Fernanda",
+      "apellido_paterno": "López",
+      "apellido_materno": "Martínez"
+    },
+    {
+      "correo": "pedro@gmail.com",
+      "contraseña": "password789",
+      "foto": "assets/images/user3.png",
+      "primer_nombre": "Pedro",
+      "segundo_nombre": "José",
+      "apellido_paterno": "García",
+      "apellido_materno": "Hernández"
+    },
+    {
+      "correo": "ana@gmail.com",
+      "contraseña": "password321",
+      "foto": "assets/images/user5ana.jpeg",
+      "primer_nombre": "Ana",
+      "segundo_nombre": "Lucía",
+      "apellido_paterno": "Martínez",
+      "apellido_materno": "Sánchez"
+    },
+    {
+      "correo": "luis@gmail.com",
+      "contraseña": "password654",
+      "foto": "assets/images/user4.jpg",
+      "primer_nombre": "Luis",
+      "segundo_nombre": "Miguel",
+      "apellido_paterno": "Torres",
+      "apellido_materno": "Díaz"
+    },
+    {
+      "correo": "laura@gmail.com",
+      "contraseña": "password987",
+      "foto": "assets/images/user7elena.jpg",
+      "primer_nombre": "Laura",
+      "segundo_nombre": "Isabel",
+      "apellido_paterno": "Rodríguez",
+      "apellido_materno": "Pérez"
+    },
+    {
+      "correo": "jorge@gmail.com",
+      "contraseña": "password65432",
+      "foto": "assets/images/user6.jpg",
+      "primer_nombre": "Jorge",
+      "segundo_nombre": "Antonio",
+      "apellido_paterno": "Méndez",
+      "apellido_materno": "Flores"
+    },
+    {
+      "correo": "elena@gmail.com",
+      "contraseña": "password12345",
+      "foto": "assets/images/user7elena.jpg",
+      "primer_nombre": "Elena",
+      "segundo_nombre": "María",
+      "apellido_paterno": "Flores",
+      "apellido_materno": "González"
+    }
+  ]
+  

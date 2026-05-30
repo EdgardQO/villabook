@@ -1,0 +1,163 @@
+[
+    {
+      "id": 1,
+      "direccion": "Av. Javier Prado Este 1234, San Borja",
+      "ciudad": "Lima",
+      "horario": "Lunes a Sábado, 9:00 - 18:00",
+      "telefono": "+51 1 2345678",
+      "correo": "sanborja@librosti.com"
+    },
+    {
+      "id": 2,
+      "direccion": "Calle Los Olivos 456, Miraflores",
+      "ciudad": "Lima",
+      "horario": "Lunes a Viernes, 8:00 - 19:00",
+      "telefono": "+51 1 8765432",
+      "correo": "miraflores@librosti.com"
+    },
+    {
+      "id": 3,
+      "direccion": "Av. La Marina 789, Pueblo Libre",
+      "ciudad": "Lima",
+      "horario": "Lunes a Domingo, 10:00 - 20:00",
+      "telefono": "+51 1 3456789",
+      "correo": "pueblolibre@librosti.com"
+    },
+    {
+      "id": 4,
+      "direccion": "Jr. San Martín 123, Cercado",
+      "ciudad": "Arequipa",
+      "horario": "Lunes a Sábado, 9:30 - 18:30",
+      "telefono": "+51 54 123456",
+      "correo": "cercado@librosti.com"
+    },
+    {
+      "id": 5,
+      "direccion": "Av. Independencia 234, Yanahuara",
+      "ciudad": "Arequipa",
+      "horario": "Lunes a Viernes, 8:00 - 18:00",
+      "telefono": "+51 54 654321",
+      "correo": "yanahuara@librosti.com"
+    },
+    {
+      "id": 6,
+      "direccion": "Calle Real 345, Huancayo Centro",
+      "ciudad": "Huancayo",
+      "horario": "Lunes a Domingo, 9:00 - 19:00",
+      "telefono": "+51 64 123123",
+      "correo": "huancayo@librosti.com"
+    },
+    {
+      "id": 7,
+      "direccion": "Jr. Libertad 567, Cajamarca Centro",
+      "ciudad": "Cajamarca",
+      "horario": "Lunes a Sábado, 8:30 - 17:30",
+      "telefono": "+51 76 456456",
+      "correo": "cajamarca@librosti.com"
+    },
+    {
+      "id": 8,
+      "direccion": "Av. Tacna 678, Piura Norte",
+      "ciudad": "Piura",
+      "horario": "Lunes a Viernes, 9:00 - 17:00",
+      "telefono": "+51 73 567567",
+      "correo": "piura@librosti.com"
+    },
+    {
+      "id": 9,
+      "direccion": "Jr. Cuzco 789, Cusco Centro",
+      "ciudad": "Cusco",
+      "horario": "Lunes a Domingo, 10:00 - 19:00",
+      "telefono": "+51 84 678678",
+      "correo": "cusco@librosti.com"
+    },
+    {
+      "id": 10,
+      "direccion": "Av. Grau 890, Trujillo Sur",
+      "ciudad": "Trujillo",
+      "horario": "Lunes a Viernes, 8:00 - 18:00",
+      "telefono": "+51 44 789789",
+      "correo": "trujillosur@librosti.com"
+    },
+    {
+      "id": 11,
+      "direccion": "Calle Puno 123, Juliaca",
+      "ciudad": "Puno",
+      "horario": "Lunes a Sábado, 9:00 - 17:00",
+      "telefono": "+51 51 123321",
+      "correo": "juliaca@librosti.com"
+    },
+    {
+      "id": 12,
+      "direccion": "Jr. Moquegua 234, Moquegua Centro",
+      "ciudad": "Moquegua",
+      "horario": "Lunes a Domingo, 10:00 - 18:00",
+      "telefono": "+51 53 234567",
+      "correo": "moquegua@librosti.com"
+    },
+    {
+      "id": 13,
+      "direccion": "Av. Amazonas 345, Iquitos",
+      "ciudad": "Iquitos",
+      "horario": "Lunes a Sábado, 8:30 - 18:00",
+      "telefono": "+51 65 345678",
+      "correo": "iquitos@librosti.com"
+    },
+    {
+      "id": 14,
+      "direccion": "Calle La Unión 456, Tarapoto",
+      "ciudad": "Tarapoto",
+      "horario": "Lunes a Viernes, 9:00 - 19:00",
+      "telefono": "+51 42 456789",
+      "correo": "tarapoto@librosti.com"
+    },
+    {
+      "id": 15,
+      "direccion": "Av. Panamericana 567, Chiclayo",
+      "ciudad": "Chiclayo",
+      "horario": "Lunes a Domingo, 10:00 - 20:00",
+      "telefono": "+51 74 567890",
+      "correo": "chiclayo@librosti.com"
+    },
+    {
+      "id": 16,
+      "direccion": "Jr. San Miguel 678, Tacna Centro",
+      "ciudad": "Tacna",
+      "horario": "Lunes a Viernes, 8:00 - 17:00",
+      "telefono": "+51 52 678901",
+      "correo": "tacna@librosti.com"
+    },
+    {
+      "id": 17,
+      "direccion": "Av. Bolívar 789, Huaraz",
+      "ciudad": "Huaraz",
+      "horario": "Lunes a Sábado, 9:00 - 19:00",
+      "telefono": "+51 43 789012",
+      "correo": "huaraz@librosti.com"
+    },
+    {
+      "id": 18,
+      "direccion": "Jr. Las Lomas 890, Tumbes",
+      "ciudad": "Tumbes",
+      "horario": "Lunes a Domingo, 10:00 - 18:00",
+      "telefono": "+51 72 890123",
+      "correo": "tumbes@librosti.com"
+    },
+    {
+      "id": 19,
+      "direccion": "Av. Lima 901, Chimbote Centro",
+      "ciudad": "Chimbote",
+      "horario": "Lunes a Viernes, 8:00 - 17:30",
+      "telefono": "+51 43 901234",
+      "correo": "chimbote@librosti.com"
+    },
+    {
+      "id": 20,
+      "direccion": "Jr. Ayacucho 123, Ayacucho Centro",
+      "ciudad": "Ayacucho",
+      "horario": "Lunes a Sábado, 9:30 - 18:30",
+      "telefono": "+51 66 234567",
+      "correo": "ayacucho@librosti.com"
+    }
+]
+  

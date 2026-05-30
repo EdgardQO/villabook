@@ -1,0 +1,112 @@
+[
+    {
+      "idempleado": 1,
+      "apellidos": "Pérez",
+      "nombres": "Juan",
+      "cargo": "Gerente General",
+      "usuario": "jperez",
+      "clave": "12345",
+      "telefono": "(01) 555-1234",
+      "correo": "jperez@librosTI.com",
+      "foto": "https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+    },
+    {
+      "idempleado": 2,
+      "apellidos": "Ramírez",
+      "nombres": "María",
+      "cargo": "Jefa de Ventas",
+      "usuario": "mramirez",
+      "clave": "abc123",
+      "telefono": "(01) 555-5678",
+      "correo": "mramirez@librosTI.com",
+      "foto": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjUyOXwwfDF8c2VhcmNofDI1fHx3b21hbnxlbnwwfHx8fDE2ODcyMTM5Mjc&ixlib=rb-1.2.1&q=80&w=400"
+    },
+    {
+      "idempleado": 3,
+      "apellidos": "Flores",
+      "nombres": "Carlos",
+      "cargo": "Representante de Ventas",
+      "usuario": "cflores",
+      "clave": "cf4567",
+      "telefono": "(01) 555-0987",
+      "correo": "cflores@librosTI.com",
+      "foto": "https://images.pexels.com/photos/771742/pexels-photo-771742.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+    },
+    {
+      "idempleado": 4,
+      "apellidos": "Gutiérrez",
+      "nombres": "Ana",
+      "cargo": "Coordinadora de Logística",
+      "usuario": "agutierrez",
+      "clave": "anaG987",
+      "telefono": "(01) 555-1239",
+      "correo": "agutierrez@librosTI.com",
+      "foto": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjUyOXwwfDF8c2VhcmNofDI4fHx3b21hbnxlbnwwfHx8fDE2ODczODQ0NDM&ixlib=rb-1.2.1&q=80&w=400"
+    },
+    {
+      "idempleado": 5,
+      "apellidos": "Vásquez",
+      "nombres": "Luis",
+      "cargo": "Asesor Técnico",
+      "usuario": "lvasquez",
+      "clave": "lv2345",
+      "telefono": "(01) 555-8765",
+      "correo": "lvasquez@librosTI.com",
+      "foto": "https://images.pexels.com/photos/2072453/pexels-photo-2072453.jpeg?auto=compress&cs=tinysrgb&w=600"
+    },
+    {
+      "idempleado": 6,
+      "apellidos": "Rojas",
+      "nombres": "Patricia",
+      "cargo": "Vendedora",
+      "usuario": "projas",
+      "clave": "pat4567",
+      "telefono": "(01) 555-3456",
+      "correo": "projas@librosTI.com",
+      "foto": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjUyOXwwfDF8c2VhcmNofDJ8fG1hbnxlbnwwfHx8fDE2ODcyMTM5MjE&ixlib=rb-1.2.1&q=80&w=400"
+    },
+    {
+      "idempleado": 7,
+      "apellidos": "García",
+      "nombres": "José",
+      "cargo": "Jefe de IT",
+      "usuario": "jgarcia",
+      "clave": "itGar123",
+      "telefono": "(01) 555-7890",
+      "correo": "jgarcia@librosTI.com",
+      "foto": "https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+    },
+    {
+      "idempleado": 8,
+      "apellidos": "Torres",
+      "nombres": "Claudia",
+      "cargo": "Analista de Datos",
+      "usuario": "ctorres",
+      "clave": "dataclau",
+      "telefono": "(01) 555-1238",
+      "correo": "ctorres@librosTI.com",
+      "foto": "https://images.pexels.com/photos/3841338/pexels-photo-3841338.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+    },
+    {
+      "idempleado": 9,
+      "apellidos": "Chávez",
+      "nombres": "Miguel",
+      "cargo": "Desarrollador Web",
+      "usuario": "mchavez",
+      "clave": "webdev456",
+      "telefono": "(01) 555-6543",
+      "correo": "mchavez@librosTI.com",
+      "foto": "https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+    },
+    {
+      "idempleado": 10,
+      "apellidos": "Sánchez",
+      "nombres": "Carmen",
+      "cargo": "Recepcionista",
+      "usuario": "csanchez",
+      "clave": "rec123",
+      "telefono": "(01) 555-4567",
+      "correo": "csanchez@librosTI.com",
+      "foto": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjUyOXwwfDF8c2VhcmNofDEwfHx3b21hbnxlbnwwfHx8fDE2ODczODQ0Mjg&ixlib=rb-1.2.1&q=80&w=400"
+    }
+  ]
